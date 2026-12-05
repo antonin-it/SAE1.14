@@ -33,7 +33,7 @@
         </div>
         <p class="intro">
           Les outils présentés ci-dessous sont destinés exclusivement à
-          l'administration, au diagnostic et à l'audit de vos propres machines
+          l'administration, au diagnostic et à l'audit de vos procodes machines
           ou de systèmes pour lesquels vous disposez d'une autorisation écrite
           explicite.
         </p>
@@ -47,12 +47,12 @@
               qu'un pare-feu applique bien les règles attendues et qu'aucun port
               oublié n'est accessible.
             </p>
-            <div class="code-bloc">
+            <div class="code-block">
               <header>
                 <p>bash</p>
                 <button class="copy-button">Copier</button>
               </header>
-              <pre>nmap -sV -sC 192.168.1.10</pre>
+              <code>nmap -sV -sC 192.168.1.10</code>
             </div>
             <span class="caption"
               >Détection des versions de services et exécution des scripts de
@@ -82,12 +82,12 @@
               codes de statut, la redirection HTTPS et la présence effective des
               en-têtes de sécurité (CSP, HSTS, attributs de cookies).
             </p>
-            <div class="code-bloc">
+            <div class="code-block">
               <header>
                 <p>bash</p>
                 <button class="copy-button">Copier</button>
               </header>
-              <pre>curl -I https://www.exemple.com</pre>
+              <code>curl -I https://www.exemple.com</code>
             </div>
             <span class="caption"
               >Récupère uniquement les en-têtes HTTP renvoyés par le serveur
@@ -102,12 +102,14 @@
               panneaux d'administration exposés par erreur ou de vulnérabilités
               connues sur un environnement de test.
             </p>
-            <div class="code-bloc">
+            <div class="code-block">
               <header>
                 <p>bash</p>
                 <button class="copy-button">Copier</button>
               </header>
-              <pre>nuclei -u https://www.exemple.com -severity medium,high</pre>
+              <code
+                >nuclei -u https://www.exemple.com -severity medium,high</code
+              >
             </div>
             <span class="caption"
               >Lance une vérification ciblée sur les anomalies de sévérité
@@ -122,10 +124,10 @@
           <h2>Construire un laboratoire d'entrainement isolé.</h2>
         </div>
         <p class="intro">
-          L'apprentissage de la cybersécurité passe par la pratique. Mettre en
-          place un environnement de test personnel — sur une machine dédiée ou
-          via des machines virtuelles — permet de reproduire des scénarios réels
-          sans jamais exposer le réseau domestique ou Internet.
+          L'apcodentissage de la cybersécurité passe par la pratique. Mettre en
+          place un environnement de test personnel sur une machine dédiée ou via
+          des machines virtuelles permet de reproduire des scénarios réels sans
+          jamais exposer le réseau domestique ou Internet.
         </p>
         <div class="content card-box">
           <div class="card">
