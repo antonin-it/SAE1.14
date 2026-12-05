@@ -177,15 +177,14 @@
           <div class="code-bloc">
             <header>
               <p>texte (En-Tête HTTP)</p>
-              <button>Copier</button>
+              <button class="copy">Copier</button>
             </header>
-            <pre>
-Strict-Transport-Security: max-age=31536000; includeSubDomains
-Content-Security-Policy: default-src 'self'; img-src 'self' data:;
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: strict-origin-when-cross-origin
-            </pre>
+            <code>
+              Strict-Transport-Security: max-age=31536000; includeSubDomains
+              Content-Security-Policy: default-src 'self'; img-src 'self' data:;
+              X-Content-Type-Options: nosniff X-Frame-Options: DENY
+              Referrer-Policy: strict-origin-when-cross-origin
+            </code>
           </div>
         </div>
       </section>
@@ -253,7 +252,9 @@ Referrer-Policy: strict-origin-when-cross-origin
           auditer une infrastrucure, ainsi qu'une chexklist d'hygiène numérique
           pour sécuriser vos environnements au quotiduen.
         </p>
-        <button>Explorer la boîte à outils & la checklist</button>
+        <button class="next-page">
+          Explorer la boîte à outils & la checklist
+        </button>
       </section>
     </main>
     <footer>

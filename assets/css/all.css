@@ -129,7 +129,7 @@ section {
   z-index: 1;
   text-align: center;
   background-color: var(--accent-glow);
-  padding: 5rem 10rem;
+  padding: 5% 10%;
   border-radius: 20px;
 }
 

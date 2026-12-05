@@ -23,8 +23,165 @@
         <img src="/assets/images/images.jpeg" alt="tmp" />
         <div id="hero-overlay"></div>
         <div id="title-case">
-          <h1 id="title">Accueil</h1>
+          <h1 id="title">Boîte à outils d'audit et hygiène numérique</h1>
         </div>
+      </section>
+
+      <section class="content-section">
+        <div class="title-box">
+          <h2>Les indispensables pour auditer son infrastructure</h2>
+        </div>
+        <p class="intro">
+          Les outils présentés ci-dessous sont destinés exclusivement à
+          l'administration, au diagnostic et à l'audit de vos propres machines
+          ou de systèmes pour lesquels vous disposez d'une autorisation écrite
+          explicite.
+        </p>
+        <div class="content card-box">
+          <div class="card">
+            <h3>Cartographie Réseau</h3>
+            <p>
+              Référence incontournable pour explorer un réseau local, Nmap
+              identifie les hôtes actifs, les ports ouverts et les versions
+              exactes des services exposés. Il permet de vérifier concrètement
+              qu'un pare-feu applique bien les règles attendues et qu'aucun port
+              oublié n'est accessible.
+            </p>
+            <div class="code-bloc">
+              <header>
+                <p>bash</p>
+                <button class="copy-button">Copier</button>
+              </header>
+              <pre>nmap -sV -sC 192.168.1.10</pre>
+            </div>
+            <span class="caption"
+              >Détection des versions de services et exécution des scripts de
+              diagnostic par défaut sur un hôte local.</span
+            >
+          </div>
+          <div class="card">
+            <h3>Analyse de trames</h3>
+            <p>
+              Analyseur de protocoles réseau, Wireshark capture le trafic en
+              temps réel pour inspecter chaque paquet de la couche liaison
+              jusqu'à la couche application. Il est indispensable pour vérifier
+              qu'un flux est bien chiffré en TLS ou pour diagnostiquer une
+              anomalie DNS ou TCP.
+            </p>
+            <p>Exemple de filtre : <code>tls.handshake or dns</code></p>
+            <span class="caption"
+              >Filtre d'affichage isolant uniquement les reqiuêtes DNS et les
+              négociation de certificats TLS.</span
+            >
+          </div>
+          <div class="card">
+            <h3>Inspection web</h3>
+            <p>
+              En ligne de commande avec cURL ou via l'onglet Réseau du
+              navigateur, l'inspection des requêtes HTTP permet de contrôler les
+              codes de statut, la redirection HTTPS et la présence effective des
+              en-têtes de sécurité (CSP, HSTS, attributs de cookies).
+            </p>
+            <div class="code-bloc">
+              <header>
+                <p>bash</p>
+                <button class="copy-button">Copier</button>
+              </header>
+              <pre>curl -I https://www.exemple.com</pre>
+            </div>
+            <span class="caption"
+              >Récupère uniquement les en-têtes HTTP renvoyés par le serveur
+              sans télécharger le corps de la page.</span
+            >
+          </div>
+          <div class="card">
+            <h3>Audit de configuration</h3>
+            <p>
+              Scanner rapide basé sur des modèles communautaires au format YAML,
+              Nuclei automatise la recherche de mauvaises configurations, de
+              panneaux d'administration exposés par erreur ou de vulnérabilités
+              connues sur un environnement de test.
+            </p>
+            <div class="code-bloc">
+              <header>
+                <p>bash</p>
+                <button class="copy-button">Copier</button>
+              </header>
+              <pre>nuclei -u https://www.exemple.com -severity medium,high</pre>
+            </div>
+            <span class="caption"
+              >Lance une vérification ciblée sur les anomalies de sévérité
+              moyenne à élevée.</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="title-box">
+          <h2>Construire un laboratoire d'entrainement isolé.</h2>
+        </div>
+        <p class="intro">
+          L'apprentissage de la cybersécurité passe par la pratique. Mettre en
+          place un environnement de test personnel — sur une machine dédiée ou
+          via des machines virtuelles — permet de reproduire des scénarios réels
+          sans jamais exposer le réseau domestique ou Internet.
+        </p>
+        <div class="content card-box">
+          <div class="card">
+            <h3>Isolation stricte du réseau</h3>
+            <p>
+              Les machines cibles et les conteneurs d'audit doivent fonctionner
+              dans un réseau interne virtuel ou cloisonné, sans exposition
+              directe sur Internet. L'utilisation de conteneurs dédiés permet de
+              cloisonner les outils et de réinitialiser l'environnement en
+              quelques secondes.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Reproductiilité et documentation</h3>
+            <p>
+              Chaque déploiement (services web, règles de pare-feu, scripts de
+              configuration) gagne à être versionné sous Git et documenté.
+              Documenter ses tests et ses erreurs transforme chaque manipulation
+              en base de connaissances réutilisable.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Veille technique continue</h3>
+            <p>
+              Les vulnérabilités évoluent chaque jour. Suivre les bulletins
+              d'alerte officiels (comme le CERT-FR de l'ANSSI) et les
+              recommandations de l'OWASP permet d'anticiper les failles
+              critiques et d'adapter ses configurations avant qu'elles ne soient
+              exploitées.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="title-box">
+          <h2>Checklist d'hygièn numérique</h2>
+          <h3>Évaluez vos réflexes.</h3>
+        </div>
+        <p class="intro">
+          Avant même de déployer des outils avancés, la majorité des incidents
+          se prévient grâce à des habitudes simples et rigoureuses. Cochez
+          bonnes pratiques que vous appliquez déjà pour évaluer votre niveau de
+          protection.
+        </p>
+        <!-- faire un quiz plus tard. -->
+      </section>
+
+      <section class="content-section">
+        <h2>Qui est derrière ce projet ?</h2>
+        <p>
+          Découvrez mon parcours en BUT Réseaux & Télécommunications, ma
+          démarche de conception pour ce site et les coulisses techniques de sa
+          réalisation.
+        </p>
+        <button class="next-page">Découvrir la page à propos</button>
       </section>
     </main>
     <footer>
